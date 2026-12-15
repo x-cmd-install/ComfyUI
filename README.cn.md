@@ -14,12 +14,12 @@ x install ComfyUI
 
 ## 代码洞察
 
-合计: **1,392,311** 行代码（覆盖前 5 种语言、共 **1250** 个文件）。
+合计: **1,394,895** 行代码（覆盖前 5 种语言、共 **1261** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Json | 1,071,131 | 0 | 1 | 160 |
-| Python | 315,419 | 9,015 | 52,064 | 1086 |
+| Python | 318,003 | 9,049 | 52,390 | 1097 |
 | Yaml | 5,679 | 0 | 17 | 1 |
 | Toml | 67 | 3 | 5 | 1 |
 | Ini | 15 | 62 | 16 | 2 |
@@ -32,38 +32,38 @@ x install ComfyUI
 
 ## 发布
 
-- **最新版本**: `v0.48.0` (2026-12-09)
-- **最近提交**: 2026-12-14
+- **最新版本**: `v0.49.0` (2026-12-15)
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 151,278 · **Fork**: 18,184 · **开放 issue**: 9,924 · **贡献者**: 369
+- **Star**: 151,462 · **Fork**: 18,207 · **开放 issue**: 9,930 · **贡献者**: 369
 
 ## 累计统计
 
-- **发布数**: 169 · **已合并 PR**: 3900 · **开放 PR**: 1233 · **已关闭 issue**: 5308 · **开放 issue**: 4616 · **提交数**: 6543
+- **发布数**: 170 · **已合并 PR**: 3921 · **开放 PR**: 1235 · **已关闭 issue**: 5310 · **开放 issue**: 4620 · **提交数**: 6565
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 26 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 69 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-24 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-15 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 27 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 70 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-25 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [ComfyUI_windows_portable_amd.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.48.0/ComfyUI_windows_portable_amd.7z) | 1.6 GiB | `native/win/x64` |
-| [ComfyUI_windows_portable_intel.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.48.0/ComfyUI_windows_portable_intel.7z) | 1.4 GiB | `native/win/x64` |
-| [ComfyUI_windows_portable_nvidia.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.48.0/ComfyUI_windows_portable_nvidia.7z) | 1.9 GiB | `native/win/x64` |
-| [ComfyUI_windows_portable_nvidia_arm64.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.48.0/ComfyUI_windows_portable_nvidia_arm64.7z) | 1.8 GiB | `native/win/arm64` |
-| [ComfyUI_windows_portable_nvidia_cu126.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.48.0/ComfyUI_windows_portable_nvidia_cu126.7z) | 1.8 GiB | `native/win/x64` |
+| [ComfyUI_windows_portable_amd.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.49.0/ComfyUI_windows_portable_amd.7z) | 1.6 GiB | `native/win/x64` |
+| [ComfyUI_windows_portable_intel.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.49.0/ComfyUI_windows_portable_intel.7z) | 1.4 GiB | `native/win/x64` |
+| [ComfyUI_windows_portable_nvidia.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.49.0/ComfyUI_windows_portable_nvidia.7z) | 1.9 GiB | `native/win/x64` |
+| [ComfyUI_windows_portable_nvidia_arm64.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.49.0/ComfyUI_windows_portable_nvidia_arm64.7z) | 1.8 GiB | `native/win/arm64` |
+| [ComfyUI_windows_portable_nvidia_cu126.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.49.0/ComfyUI_windows_portable_nvidia_cu126.7z) | 1.8 GiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ ComfyUI 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T13:20:22Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T19:04:39Z._
