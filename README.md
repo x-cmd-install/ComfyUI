@@ -14,12 +14,12 @@ x install ComfyUI
 
 ## Code insight
 
-Total: **1,397,930** lines of code across **1267** files in the top 5 languages.
+Total: **1,397,932** lines of code across **1267** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 1,071,131 | 0 | 1 | 160 |
-| Python | 321,038 | 9,087 | 52,706 | 1103 |
+| Python | 321,040 | 9,087 | 52,706 | 1103 |
 | Yaml | 5,679 | 0 | 17 | 1 |
 | Toml | 67 | 3 | 5 | 1 |
 | Ini | 15 | 62 | 16 | 2 |
@@ -33,27 +33,27 @@ Total: **1,397,930** lines of code across **1267** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.49.0` (2026-12-15)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 151,950 · **Forks**: 18,290 · **Open issues**: 9,960 · **Contributors**: 369
+- **Stars**: 152,095 · **Forks**: 18,323 · **Open issues**: 9,963 · **Contributors**: 368
 
 ## Totals (cumulative)
 
-- **Releases**: 170 · **Merged PRs**: 3947 · **Open PRs**: 1262 · **Closed issues**: 5312 · **Open issues**: 4648 · **Commits**: 6592
+- **Releases**: 170 · **Merged PRs**: 3946 · **Open PRs**: 1272 · **Closed issues**: 5315 · **Open issues**: 4648 · **Commits**: 6594
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-22 | 26 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-24 | 70 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-29 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-20 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 26 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 69 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-30 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for ComfyUI lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:35:53Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:23:41Z._
