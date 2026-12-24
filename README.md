@@ -14,12 +14,12 @@ x install ComfyUI
 
 ## Code insight
 
-Total: **1,401,186** lines of code across **1274** files in the top 5 languages.
+Total: **1,402,265** lines of code across **1275** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 1,071,131 | 0 | 1 | 160 |
-| Python | 324,294 | 9,120 | 53,118 | 1110 |
+| Python | 325,373 | 9,155 | 53,224 | 1111 |
 | Yaml | 5,679 | 0 | 17 | 1 |
 | Toml | 67 | 3 | 5 | 1 |
 | Ini | 15 | 62 | 16 | 2 |
@@ -32,38 +32,38 @@ Total: **1,401,186** lines of code across **1274** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.49.0` (2026-12-15)
-- **Last commit**: 2026-12-22
+- **Latest**: `v0.50.0` (2026-12-23)
+- **Last commit**: 2026-12-24
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 152,581 · **Forks**: 18,427 · **Open issues**: 9,966 · **Contributors**: 368
+- **Stars**: 152,750 · **Forks**: 18,457 · **Open issues**: 9,967 · **Contributors**: 369
 
 ## Totals (cumulative)
 
-- **Releases**: 170 · **Merged PRs**: 3963 · **Open PRs**: 1293 · **Closed issues**: 5319 · **Open issues**: 4647 · **Commits**: 6612
+- **Releases**: 171 · **Merged PRs**: 3970 · **Open PRs**: 1295 · **Closed issues**: 5319 · **Open issues**: 4648 · **Commits**: 6619
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 13 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 25 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-28 | 69 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-02 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-24 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 26 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-29 | 70 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-03 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [ComfyUI_windows_portable_amd.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.49.0/ComfyUI_windows_portable_amd.7z) | 1.6 GiB | `native/win/x64` |
-| [ComfyUI_windows_portable_intel.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.49.0/ComfyUI_windows_portable_intel.7z) | 1.4 GiB | `native/win/x64` |
-| [ComfyUI_windows_portable_nvidia.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.49.0/ComfyUI_windows_portable_nvidia.7z) | 1.9 GiB | `native/win/x64` |
-| [ComfyUI_windows_portable_nvidia_arm64.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.49.0/ComfyUI_windows_portable_nvidia_arm64.7z) | 1.8 GiB | `native/win/arm64` |
-| [ComfyUI_windows_portable_nvidia_cu126.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.49.0/ComfyUI_windows_portable_nvidia_cu126.7z) | 1.8 GiB | `native/win/x64` |
+| [ComfyUI_windows_portable_amd.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_amd.7z) | 1.5 GiB | `native/win/x64` |
+| [ComfyUI_windows_portable_intel.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_intel.7z) | 1.3 GiB | `native/win/x64` |
+| [ComfyUI_windows_portable_nvidia.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_nvidia.7z) | 1.8 GiB | `native/win/x64` |
+| [ComfyUI_windows_portable_nvidia_arm64.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_nvidia_arm64.7z) | 1.7 GiB | `native/win/arm64` |
+| [ComfyUI_windows_portable_nvidia_cu126.7z](https://github.com/comfyanonymous/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_nvidia_cu126.7z) | 1.7 GiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for ComfyUI lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:28:54Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:32:05Z._
