@@ -14,12 +14,12 @@ x install ComfyUI
 
 ## Code insight
 
-Total: **1,402,265** lines of code across **1275** files in the top 5 languages.
+Total: **1,402,379** lines of code across **1275** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 1,071,131 | 0 | 1 | 160 |
-| Python | 325,373 | 9,155 | 53,224 | 1111 |
+| Python | 325,487 | 9,157 | 53,244 | 1111 |
 | Yaml | 5,679 | 0 | 17 | 1 |
 | Toml | 67 | 3 | 5 | 1 |
 | Ini | 15 | 62 | 16 | 2 |
@@ -38,22 +38,22 @@ Total: **1,402,265** lines of code across **1275** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 152,750 · **Forks**: 18,457 · **Open issues**: 9,967 · **Contributors**: 369
+- **Stars**: 152,915 · **Forks**: 18,464 · **Open issues**: 9,971 · **Contributors**: 369
 
 ## Totals (cumulative)
 
-- **Releases**: 171 · **Merged PRs**: 3970 · **Open PRs**: 1295 · **Closed issues**: 5319 · **Open issues**: 4648 · **Commits**: 6619
+- **Releases**: 171 · **Merged PRs**: 3973 · **Open PRs**: 1301 · **Closed issues**: 5320 · **Open issues**: 4651 · **Commits**: 6622
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 26 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 70 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-03 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-25 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 26 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 70 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-04 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for ComfyUI lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:32:05Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:18:30Z._
