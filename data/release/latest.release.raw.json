@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1587621825,
       "digest": "sha256:e225d57f159956f0625d7118ce92f6a370e01d71751b7440c55cb3ed8baf7563",
-      "download_count": 4145,
+      "download_count": 7606,
       "created_at": "2026-12-23T23:17:50Z",
       "updated_at": "2026-12-23T23:19:05Z",
       "browser_download_url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_amd.7z"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1403003776,
       "digest": "sha256:85404bb9242ed73f56c0eef7eb67f766433632744ecd93bfbb4789f6a146bbc7",
-      "download_count": 1752,
+      "download_count": 2811,
       "created_at": "2026-12-23T23:11:52Z",
       "updated_at": "2026-12-23T23:13:55Z",
       "browser_download_url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_intel.7z"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1970315900,
       "digest": "sha256:ee186ed7678eba4ce4afde6c1d4c0ff8eff708043fa7bf926c2bdb28e7b59f1d",
-      "download_count": 34502,
+      "download_count": 63878,
       "created_at": "2026-12-23T23:07:41Z",
       "updated_at": "2026-12-23T23:12:07Z",
       "browser_download_url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_nvidia.7z"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1804132530,
       "digest": "sha256:e0a33f866bd5d0c29e8daceed9a0ebe9586f1e55c89a2789b9e89874bba8c2b2",
-      "download_count": 454,
+      "download_count": 753,
       "created_at": "2026-12-23T23:10:25Z",
       "updated_at": "2026-12-23T23:12:00Z",
       "browser_download_url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_nvidia_arm64.7z"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1861634192,
       "digest": "sha256:13708eed38230bd4da56f689d46dea0e9308dcf487381baff997553f46b5d309",
-      "download_count": 7859,
+      "download_count": 12890,
       "created_at": "2026-12-23T23:26:29Z",
       "updated_at": "2026-12-23T23:29:12Z",
       "browser_download_url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_nvidia_cu126.7z"
